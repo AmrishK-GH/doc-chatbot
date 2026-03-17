@@ -1,0 +1,9 @@
+langchain
+langchain-openai
+openai
+faiss-cpu
+pymupdf
+python-docx
+python-pptx
+streamlit
+python-dotenv

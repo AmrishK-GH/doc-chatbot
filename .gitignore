@@ -1,0 +1,19 @@
+# Environment variables
+.env
+
+# Virtual environment
+venv/
+
+# Vector store (auto-generated, can be rebuilt)
+vectorstore/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# Documents (personal files, don't commit)
+docs/
